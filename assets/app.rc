@@ -1,0 +1,37 @@
+#pragma code_page(65001)
+
+// Application Icon (ID 1)
+1 ICON "road_thrash.ico"
+
+// Side-by-Side Application Manifest (ID 1, RT_MANIFEST = 24)
+1 24 "app.manifest"
+
+// Win32 Version Metadata
+1 VERSIONINFO
+FILEVERSION    1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK  0x3fL
+FILEFLAGS      0x0L
+FILEOS         0x40004L
+FILETYPE       0x1L
+FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Road Thrash Studios"
+            VALUE "FileDescription",  "ROAD THRASH: WGSL \x2014 Hardware-Accelerated 3D Racing"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "road_thrash_wgpu"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Road Thrash Studios"
+            VALUE "OriginalFilename", "road_thrash_wgpu.exe"
+            VALUE "ProductName",      "ROAD THRASH: WGSL"
+            VALUE "ProductVersion",   "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

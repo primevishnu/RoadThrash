@@ -1,0 +1,17 @@
+# Rust build output
+/target/
+
+# Staged release bundles and installers
+/dist/
+
+# Raw uncompressed snapshot captures (showcase JPEGs live in docs/screenshots/)
+/screenshots/
+
+# Local logs, temp files, OS metadata
+*.pdb
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
